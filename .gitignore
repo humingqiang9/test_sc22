@@ -1,1 +1,23 @@
-(groovy_closure_LtEJfB.groovy is a source code file, so nothing needs to be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.zig-cache/
+zig-cache/
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
