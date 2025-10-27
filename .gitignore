@@ -1,22 +1,16 @@
 ```
-# PowerShell session files
-*.ps1
-
-# Logs and temp files
-*.log
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Executables
+final_test
+max_finder
+temp_program
+test_program
+# Temporary files
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
