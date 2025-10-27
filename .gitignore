@@ -1,44 +1,32 @@
 ```
-# Environment and config files
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.cr
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
-*.out
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-*.egg-info/
-.Python
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
 # System files
 .DS_Store
