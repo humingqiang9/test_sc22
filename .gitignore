@@ -1,1 +1,15 @@
-Nothing to output - the added files are both Python source files (.py) which should not be ignored.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if they contain sensitive data)
+*.ini
+!*.ini
+
+# If db_config_12345.ini contains sensitive data, you may want to add:
+# db_config_*.ini
+# Or if it's a generated file:
+# db_config_*.ini
+```
