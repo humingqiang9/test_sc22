@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ml
-```
+(service-config-2839.yaml is a config file, so it should not be ignored)
