@@ -1,12 +1,16 @@
 ```
-# Compiled and build artifacts
+# Zig build artifacts
+zig-cache/
+zig-out/
 *.o
 *.obj
-*.out
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.julia/
-.zig/
+deps/
 
 # Logs and temp files
 *.log
