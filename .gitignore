@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file 'st4r4XiatD.groovy' appears to be a source code file that should be tracked in the repository.
+```
+# Backup files
+*.bak
+
+# Temporary and generated files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+```
