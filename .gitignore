@@ -1,21 +1,26 @@
 ```
-# Compiled files
-*.m~
-*.oct
-*.o
-*.obj
-
-# Logs and temp files
+# Compiled and build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+*.dvi
+*.ps
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 ```
