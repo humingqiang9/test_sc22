@@ -1,15 +1,28 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Ruby build artifacts
+*.gem
+*.rbc
+.bundle/
+Gemfile.lock
 
-# Logs and temp files
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.tmp
-*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies
+vendor/bundle/
 ```
