@@ -1,18 +1,40 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
-
-# Other files and folders
-.settings/
-
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+```
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.class
+*.pyc
+__pycache__/
+*.dll.config
+*.pdb
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+# Build directories
+dist/
+build/
+target/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs and temp files
+*.log
+*.tmp
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# OS
+.DS_Store
+Thumbs.db
+```
