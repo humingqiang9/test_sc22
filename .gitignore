@@ -1,4 +1,11 @@
 ```
-# Compiled and build artifacts
-*.fs
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 ```
