@@ -1,32 +1,51 @@
-```
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dylib
-*.dll
-*.exe
+```zig
+# Zig build artifacts
+zig-cache/
+zig-out/
 *.o
 *.obj
 *.a
 *.lib
-*.out
+*.so
+*.dylib
+*.dll
 
 # Dependencies
-.nimble/
-nimcache/
+.zig-cache/
+deps/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
+
+# System files
+.DS_Store
+Thumbs.db
+```
+
+Wait, let me reconsider. The only file added is `hello_zig.zig` which is a source file. There are no build artifacts, dependency directories, or temporary files in the change list that would indicate this is a Zig project with generated files that need to be ignored.
+
+Since only a source file (.zig) was added and no build artifacts or dependency directories are present in the changes, the output should be empty.
+
+```zig
+
 ```
