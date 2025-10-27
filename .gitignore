@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.v
-```
+Nothing to output - the change list contains only a single Haskell source file (.hs) which should not be ignored.
