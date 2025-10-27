@@ -1,4 +1,4 @@
 ```
-# Compiled and build artifacts
-*.m
+# Deployment files
+nodejs-deployment-*.yaml
 ```
