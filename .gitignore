@@ -1,18 +1,72 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+```
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+pipenv/
+poetry.lock
 
-# Other files and folders
-.settings/
+# Build artifacts
+dist/
+build/
+*.egg-info/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
+*.obj
+*.out
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Logs
+*.log
+logs/
+log/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Environment
+.env
+.env.local
+.env.*
+.envrc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# System
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Docker
+.dockerenv
+Dockerfile.*
+docker-compose.*
+```
