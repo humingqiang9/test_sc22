@@ -1,26 +1,18 @@
 ```
 # Compiled and build artifacts
+*.beam
 *.o
 *.obj
-*.mod
-*.smod
-*.exe
-
+ebin/
+_build/
 # Dependencies
-build/
-dist/
-
+deps/
+_rebar/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
 # Editors
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
