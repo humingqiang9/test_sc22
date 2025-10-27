@@ -1,1 +1,1 @@
-Nothing should be ignored since the added files are all Lua source code files (.lua) which are legitimate source files that should be tracked in version control.
+Nothing to ignore - the change list contains only a source code file (.swift) without any build artifacts, dependencies, or temporary files.
