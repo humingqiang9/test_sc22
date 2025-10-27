@@ -1,18 +1,4 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Swap result files
+swap_result_*.txt
 ```
