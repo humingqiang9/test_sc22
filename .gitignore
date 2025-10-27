@@ -1,57 +1,52 @@
 ```
-# Dependencies
-node_modules/
-
-# Package lock file
-package-lock.json
-
-# Environment files
-.env
-.env.local
-.env.*
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Build artifacts
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
-*.out
+.gradle/
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
-*.coverage
-.coverage.*
-
-# Testing
-.pytest_cache/
-.mypy_cache/
+.coverage
 
 # Compressed files
 *.zip
@@ -76,4 +71,7 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Temporary file from changes
+tmp.*.lua
 ```
