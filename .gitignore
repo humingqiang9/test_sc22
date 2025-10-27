@@ -1,72 +1,19 @@
-```
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-pipenv/
-poetry.lock
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
+```gitignore
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-*.so
-*.dylib
-*.dll
-*.exe
-*.o
-*.obj
-*.out
-*.class
-*.jar
-*.war
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
+__pycache__/
 
-# Logs
+# Logs and temp files
 *.log
-logs/
-log/
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
-.envrc
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# System
-.DS_Store
-Thumbs.db
-*.tmp
-*.temp
-*.bak
-*.backup
-
-# Docker
-.dockerenv
-Dockerfile.*
-docker-compose.*
 ```
