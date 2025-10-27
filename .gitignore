@@ -1,5 +1,4 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Docker related
+Dockerfile.go.multi-stage
 ```
