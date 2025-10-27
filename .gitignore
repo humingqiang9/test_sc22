@@ -1,16 +1,43 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Executables
-final_test
-max_finder
-temp_program
-test_program
-# Temporary files
-*.tmp
-*.swp
-# Logs
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.Rprofile
+*.Rproj
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
 ```
