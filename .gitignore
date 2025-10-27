@@ -1,9 +1,15 @@
 ```
-# Compiled files
-*.m~
-*.oct
+# Compiled and build artifacts
 *.o
 *.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Assembly specific
+*.asm~
 
 # Logs and temp files
 *.log
@@ -14,8 +20,7 @@
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
