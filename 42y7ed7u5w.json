@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "data": {
+    "users": [
+      {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice.johnson@example.com",
+        "age": 28,
+        "active": true
+      },
+      {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob.smith@example.com",
+        "age": 34,
+        "active": true
+      },
+      {
+        "id": 3,
+        "name": "Carol Davis",
+        "email": "carol.davis@example.com",
+        "age": 22,
+        "active": false
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 10,
+      "total": 3
+    }
+  },
+  "message": "Users retrieved successfully",
+  "timestamp": "2023-10-28T14:30:00Z"
+}

@@ -1,50 +1,23 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.ali
-
-# Dependencies
-lib/
-obj/
-*.so
-*.dll
-*.a
+# Environment
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build directories
-build/
-dist/
-target/
+# System files
+.DS_Store
+Thumbs.db
 
-# Python specific (if Python files detected)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Compression files
+# Compressed files
 *.zip
 *.gz
 *.tar
