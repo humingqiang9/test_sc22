@@ -1,1 +1,4 @@
-Nothing should be ignored since the added files are all Lua source code files (.lua) which are legitimate source files that should be tracked in version control.
+```
+# PowerShell session files
+*.ps1
+```
