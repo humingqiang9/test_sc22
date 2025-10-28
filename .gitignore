@@ -1,51 +1,67 @@
-```zig
-# Zig build artifacts
-zig-cache/
-zig-out/
+```gitignore
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.a
-*.lib
-*.so
-*.dylib
+*.class
+*.exe
 *.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.zig-cache/
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
+
+# Build directories
+dist/
+build/
+target/
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.gradle/
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.gcda
-*.gcno
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
-```
+*.log
 
-Wait, let me reconsider. The only file added is `hello_zig.zig` which is a source file. There are no build artifacts, dependency directories, or temporary files in the change list that would indicate this is a Zig project with generated files that need to be ignored.
-
-Since only a source file (.zig) was added and no build artifacts or dependency directories are present in the changes, the output should be empty.
-
-```zig
-
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
