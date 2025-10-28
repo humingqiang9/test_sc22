@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `profile_e00e5c4933814e55.ts` appears to be a TypeScript source file, which should be tracked in version control.
+```
+# CI/CD
+.github/workflows/
+```
