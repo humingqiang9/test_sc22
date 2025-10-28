@@ -1,0 +1,71 @@
+# Makefile for C++ project
+# Randomly generated name: Makefile.v4sb9f
+
+# Compiler settings
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+LDFLAGS = 
+
+# Directories
+SRCDIR = src
+OBJDIR = obj
+BINDIR = bin
+
+# Source files and executable
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
+TARGET = $(BINDIR)/main
+
+# Default target
+.PHONY: all
+all: build
+
+# Build target
+.PHONY: build
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS)
+	@mkdir -p $(BINDIR)
+	$(CXX) $(OBJECTS) -o $(TARGET) $(LDFLAGS)
+	@echo "Build completed: $(TARGET)"
+
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+.PHONY: test
+test: build
+	@echo "Running tests..."
+	@if [ -f $(BINDIR)/test ]; then \
+		$(BINDIR)/test; \
+	else \
+		echo "No test executable found. Building and running unit tests..."; \
+		if [ -f "$(SRCDIR)/test.cpp" ]; then \
+			$(CXX) $(CXXFLAGS) $(SRCDIR)/test.cpp -o $(BINDIR)/test; \
+			$(BINDIR)/test; \
+		else \
+			echo "No test.cpp file found. Skipping tests."; \
+		fi \
+	fi
+
+# Clean target
+.PHONY: clean
+clean:
+	@echo "Cleaning build artifacts..."
+	@rm -rf $(OBJDIR) $(BINDIR)
+	@echo "Clean completed"
+
+# Additional helpful targets
+.PHONY: rebuild
+rebuild: clean build
+
+.PHONY: help
+help:
+	@echo "Available targets:"
+	@echo "  all     - Build the project (default)"
+	@echo "  build   - Build the project"
+	@echo "  test    - Run tests"
+	@echo "  clean   - Remove build artifacts"
+	@echo "  rebuild - Clean and rebuild"
+	@echo "  help    - Show this help message"
