@@ -1,5 +1,6 @@
-(dateformatter_227525.ts is a source file, so no ignores needed)
-
-```ts
-
+```
+# Shell script backup/swap files
+*.sh.swp
+*.sh~
+f09451af097c78a3.sh
 ```
