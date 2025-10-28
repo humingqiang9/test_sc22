@@ -1,1 +1,5 @@
-Nothing to output - the added file 'hello_12345.asm' is a source code file and should not be ignored.
+```
+# PowerShell script backup/swap files
+*.ps1~
+*~
+```
