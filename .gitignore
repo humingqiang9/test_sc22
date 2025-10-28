@@ -1,1 +1,25 @@
-(ggomi5g0yh.py is a source file, so nothing should be ignored)
+```
+# VBA specific ignores
+*.vba~
+
+# Backup files
+*~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
