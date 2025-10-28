@@ -1,13 +1,19 @@
 ```
 # Compiled and build artifacts
-*.pp
+*.pyc
+__pycache__/
+*.o
+*.obj
 
 # Dependencies
-# (no dependency directories detected in changes)
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -18,7 +24,33 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Scraping/automation temp files
+*.tmp
+temp/
 ```
