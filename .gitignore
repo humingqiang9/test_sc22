@@ -1,5 +1,1 @@
-```
-# PowerShell script backup/swap files
-*.ps1~
-*~
-```
+Nothing to output - the change list contains only a Scala source file (sumFunction_12345.scala) which should not be ignored.
