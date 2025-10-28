@@ -1,16 +1,21 @@
 ```
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Build artifacts
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
 *.o
 *.obj
 *.out
-build/
-dist/
-target/
+*.pyc
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 
 # Dependencies
 node_modules/
@@ -19,26 +24,46 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
+target/
 .gradle/
+paket-files/
+packages/
+lib/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.~*
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+*.env
 
 # Editors
 .vscode/
 .idea/
-
-# Logs
-*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# System files
-.DS_Store
-Thumbs.db
+# Build/dist folders
+dist/
+build/
+out/
+release/
+debug/
 ```
