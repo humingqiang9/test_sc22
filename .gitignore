@@ -1,14 +1,8 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
+# Environment
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -19,7 +13,6 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
 ```
