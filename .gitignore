@@ -1,22 +1,11 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Dependencies
-ebin/
-deps/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
+# Configuration files
+*.ini
 
-# Erlang-specific
-erl_crash.dump
+# Logs
+*.log
 ```
