@@ -1,4 +1,30 @@
 ```
-# Compiled and build artifacts
-*.v
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+target/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
