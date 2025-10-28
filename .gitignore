@@ -1,12 +1,24 @@
 ```
-# Backup files
-*.bak
+# PHP related
+*.php~
+*.php.bak
+*.php.swp
 
-# Temporary and generated files
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
