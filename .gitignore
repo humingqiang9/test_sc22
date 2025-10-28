@@ -1,9 +1,3 @@
 ```
-# Thrift generated files
-*.thrift.gen-*
-*.thrift.go
-*.thrift.py
-*.thrift.js
-*.thrift.java
-gen-*/
+*.xml
 ```
