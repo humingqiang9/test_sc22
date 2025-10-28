@@ -1,4 +1,1 @@
-```
-# Temporary docker-compose files
-docker-compose-*.yml
-```
+Nothing should be ignored based on the provided file changes. The added file `user-profile-ihu2lmwo.component.ts` is a source code file that should be tracked in version control.
