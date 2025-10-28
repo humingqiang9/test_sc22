@@ -1,6 +1,10 @@
 ```
-# Assembly build artifacts
-*.o
-*.obj
-*.out
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# R build artifacts
+.Rproj.user/
+.Rhistory
+.Rdata
 ```
