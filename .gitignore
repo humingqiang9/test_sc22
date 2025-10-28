@@ -1,40 +1,7 @@
 ```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-*.class
-*.pyc
-__pycache__/
-*.dll.config
-*.pdb
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-# Build directories
-dist/
-build/
-target/
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-# Logs and temp files
-*.log
-*.tmp
-# Coverage
-coverage/
-htmlcov/
-.coverage
-# OS
-.DS_Store
-Thumbs.db
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile
 ```
