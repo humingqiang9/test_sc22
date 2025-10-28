@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing needs to be added to .gitignore as the changes only include Python source files (.py) which are source code files that should not be ignored.
