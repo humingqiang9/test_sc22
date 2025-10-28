@@ -1,1 +1,16 @@
-Nothing to output - the change list contains only a single Python source file (0q33pwwnln.py) which should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+__pycache__/
+*.pyc
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
