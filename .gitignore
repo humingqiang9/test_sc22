@@ -1,1 +1,23 @@
-Nothing to output - the change list contains only a single Haskell source file (.hs) which should not be ignored.
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.go
+*.thrift.perl
+*.thrift.cpp
+*.thrift.st
+*.thrift.csharp
+*.thrift.d
+*.thrift.py
+*.thrift.js
+*.thrift.lua
+*.thrift.erl
+*.thrift.rs
+gen-*/
+```
