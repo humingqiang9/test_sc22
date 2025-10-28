@@ -1,24 +1,208 @@
-```
+```csharp
 # Compiled and build artifacts
-*.pp
+*.dll
+*.exe
+*.pdb
+*.obj
+*.o
+*.out
+*.class
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.so
+*.a
+*.lib
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
 # Dependencies
-# (no dependency directories detected in changes)
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
+node_modules/
+venv/
+.venv/
+.env/
 .env.local
 .env.*
+.envrc
+.pip/
+.venv/
+pip-log.txt
+pip-selfcheck.json
+.tox/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Editors
+# Build directories
+build/
+dist/
+target/
+bin/
+obj/
+out/
+release/
+debug/
+.vs/
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
 
-# System files
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.log
+
+# Environment specific
+.env
+.env.local
+.env.dev
+.env.test
+.env.prod
+*.env
+.envrc
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage*
+*.coverage
+coverage.xml
+.pytest_cache/
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Compiled source
+*.class
+*.o
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+*.pyc
+*.pyo
+*.pyd
+*.jar
+*.war
+*.ear
+*.swp
+*.swo
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
+
+# Julia specific
+.julia/
+julia-*/
+Manifest.toml
+Project.toml.bak
+
+# Zig specific
+zig-*/
+.zig/
+zig-cache/
+
+# Gradle specific
+.gradle/
+build/
+
+# Maven specific
+target/
+.mvn/
+mvnw
+mvnw.cmd
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+jspm_packages/
+
+# C# specific
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/launchSettings.json
+**/appsettings.json
+**/appsettings.*.json
 ```
