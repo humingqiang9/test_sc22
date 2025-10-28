@@ -1,13 +1,1 @@
-```
-# Compiled and binary files
-*.o
-*.obj
-*.out
-# Assembly/build artifacts
-*.asm~
-*.s~
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-```
+Nothing should be ignored based on the provided file changes. The added file `form_yf1x7may.php` is a PHP source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
