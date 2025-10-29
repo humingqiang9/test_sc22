@@ -1,1 +1,24 @@
-Nothing should be ignored based on the provided file changes. The only added file is 'LoginForm.vue', which is a source code file and should not be ignored.
+```
+# Build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
+
+# Dependencies
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+```
