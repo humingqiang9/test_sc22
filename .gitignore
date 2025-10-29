@@ -1,1 +1,23 @@
-Nothing to ignore - the added file `fortran_loop.f90` is a source code file and should be tracked in version control.
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.go
+*.thrift.d
+*.thrift.st
+*.thrift.csharp
+*.thrift.swift
+*.thrift.scl
+*.thrift.node
+*.thrift.lua
+*.thrift.rs
+*.thrift
+```
