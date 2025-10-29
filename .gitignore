@@ -1,4 +1,6 @@
 ```
-# Configuration files
-serverless-*.yml
+# Configuration and temp files
+*.ini
+*.tmp
+*.temp
 ```
