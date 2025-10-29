@@ -1,4 +1,1 @@
-```
-# Generated from file changes
-*.thrift
-```
+Nothing to ignore - the change list contains only a source code file (.adb) without any build artifacts, dependencies, or temporary files.
