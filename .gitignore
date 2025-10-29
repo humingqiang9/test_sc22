@@ -1,1 +1,22 @@
-Nothing to ignore - the added file `fortran_loop.f90` is a source code file and should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+.eunit/
+.rebar3/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Erlang-specific
+erl_crash.dump
+```
