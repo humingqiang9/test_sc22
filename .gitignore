@@ -1,5 +1,4 @@
 ```
-# Test files
-test_*.js
-test_*.txt
+# Generated from file changes
+*.thrift
 ```
