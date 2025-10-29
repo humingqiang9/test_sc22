@@ -1,1 +1,31 @@
-Nothing to output - the change list contains only a source code file (.dart) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Build artifacts
+*.zig.cache/
+zig-cache/
+zig-out/
+random_build_*.zig
+
+# Dependencies
+node_modules/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
