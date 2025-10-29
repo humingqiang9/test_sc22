@@ -1,23 +1,10 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-*.js.map
-*.min.js
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
@@ -26,7 +13,29 @@ venv/
 .vscode/
 .idea/
 
-# OS generated files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
+.env.*
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+
+# Build directories
+dist/
+build/
+*.egg-info/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
