@@ -4,23 +4,26 @@
 __pycache__/
 *.o
 *.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.venv/
-venv/
 node_modules/
-dist/
-build/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
@@ -35,17 +38,15 @@ coverage/
 htmlcov/
 .coverage
 
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
-# Gradle
+# Build directories
+dist/
+build/
+target/
 .gradle/
 
-# Target
-target/
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
