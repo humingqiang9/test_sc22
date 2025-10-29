@@ -1,1 +1,9 @@
-Nothing should be ignored since the added files are Python source files (.py) which are source code files and should be tracked in version control.
+```
+# Compiled and build artifacts
+*.class
+# Dependencies
+# Logs and temp files
+*.tmp
+# Environment
+# Editors
+```
