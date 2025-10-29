@@ -1,5 +1,18 @@
-(binary_classifier_model_67293.py is a source file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.pl~
 
-```python
+# Logs and temp files
+*.tmp
+*.swp
+*.log
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
