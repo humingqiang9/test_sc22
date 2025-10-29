@@ -1,1 +1,18 @@
-Nothing should be ignored based on the provided file changes. The added file `useCounter_abc123.jsx` is a source code file that should be tracked in version control.
+```
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
