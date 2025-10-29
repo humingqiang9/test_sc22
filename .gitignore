@@ -1,4 +1,23 @@
 ```
-# Build system files
-Makefile_compilation_rule_*
+# Kubernetes/YAML specific ignores (if needed)
+*.yaml.swp
+*.yml.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
