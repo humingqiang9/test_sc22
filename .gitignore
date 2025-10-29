@@ -1,26 +1,25 @@
 ```
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-build/
-dist/
-*.egg
-*.log
+# PHP compiled files
+*.php~
+
+# Temporary files
 *.tmp
 *.swp
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
 ```
