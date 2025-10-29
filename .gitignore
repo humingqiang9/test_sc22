@@ -1,9 +1,1 @@
-```
-# Configuration files
-*.ini
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided file changes, as they are only Julia source code files (.jl).
