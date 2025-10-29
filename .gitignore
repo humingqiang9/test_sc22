@@ -1,8 +1,15 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -13,6 +20,8 @@
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
+# Environment
+.env
+.env.local
+*.env.*
 ```
