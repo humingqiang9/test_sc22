@@ -1,1 +1,42 @@
-Nothing should be ignored based on the provided file changes. The added files (`api_script.py` and `ojqgft6nov.py`) are Python source code files that should be tracked in version control.
+```
+# Build artifacts
+obj/
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.nupkg
+
+# Dependencies
+packages/
+node_modules/
+.nuget/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+target/
+out/
+```
