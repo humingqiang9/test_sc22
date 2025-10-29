@@ -1,11 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-
-# Configuration files
-*.ini
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes. The added file `family_facts_2345.pl` is a source code file (Perl script) that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the change list.
