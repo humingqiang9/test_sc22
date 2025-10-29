@@ -1,1 +1,55 @@
-(random_component_0aae580d.jsx is a source file, so no .gitignore rules needed)
+```
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.ds_store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+.ENV
+.env
+.env.local
+.env.*
+.venv.bak/
+.venv-*/
+venv-*/
+.venv-*
+venv-*
+.venv-*/**
+venv-*/**
+.venv-*/**
+venv-*/**
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Icon?
+VolumeIcon.icns
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+```
