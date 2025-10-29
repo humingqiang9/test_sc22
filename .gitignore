@@ -1,41 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+(button-shadow-style.css is a source file, so no .gitignore content needed)
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+```css
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Database files
-*.db
-*.sqlite
-*.sqlite3
-
-# Python specific
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-*.whl
 ```
