@@ -1,24 +1,22 @@
 ```
-# Kubernetes/YAML specific ignores (if needed)
-*.yaml.swp
-*.yml.swp
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Compiled and build artifacts
+*.pp
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Dependencies (if any detected)
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
 node_modules/
 venv/
 .venv/
@@ -33,11 +31,6 @@ target/
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
