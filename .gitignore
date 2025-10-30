@@ -1,5 +1,40 @@
-(button-shadow-style.css is a source file, so no .gitignore content needed)
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+coverage/
 
-```css
+# Dependencies
+node_modules/
 
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test and coverage
+coverage/
+.nyc_output/
+.jest/
+mochawesome-report/
+
+# TypeScript specific
+*.d.ts
+*.map
 ```
