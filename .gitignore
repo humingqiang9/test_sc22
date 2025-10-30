@@ -1,4 +1,18 @@
 ```
-# Compiled and build artifacts
-*.m
+# Temporary and backup files
+*.tmp
+*.swp
+*.swo
+
+# Shell script related
+*.sh.bak
+*.sh~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
