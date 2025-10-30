@@ -1,0 +1,2 @@
+Array final: 50 30 40 60 20
+Suma de los elementos: 200
