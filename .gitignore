@@ -1,1 +1,23 @@
-Nothing needs to be added to .gitignore as the changes only include Python source files (.py) which are source code files that should not be ignored.
+```
+# Temporary/backup files
+*.tmp
+*~
+
+# PHP-specific
+*.php.bak
+*.php~
+.php_cs
+.php_cs.cache
+
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.backup
+```
