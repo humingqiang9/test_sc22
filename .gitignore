@@ -1,5 +1,26 @@
-(button-shadow-style.css is a source file, so no .gitignore content needed)
+```
+# Lua build artifacts
+*.luac
 
-```css
+# Dependencies
+?.rockspec
+lua_modules/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
