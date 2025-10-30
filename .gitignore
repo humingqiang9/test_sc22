@@ -1,4 +1,5 @@
 ```
-# Temporary docker-compose files
-docker-compose-*.yml
+# Compiled and build artifacts
+*.o
+*.s
 ```
