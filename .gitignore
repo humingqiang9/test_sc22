@@ -1,19 +1,9 @@
 ```
-# Compiled and build artifacts
-*.rds
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-# Dependencies
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.Rhistory
-.RData
-# Editors
-.vscode/
-.idea/
+# Configuration and YAML files
+*.yaml
+*.yml
+
+# Keep specific YAML files that were added
+!ingress.yaml
+!ingress-*.yaml
 ```
