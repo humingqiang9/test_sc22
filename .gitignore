@@ -1,9 +1,19 @@
 ```
-# VBA files
-*.vba
-
-# Backup and temporary VBA files
-*.bak
+# Compiled and build artifacts
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+# Dependencies
+# Logs and temp files
+*.log
 *.tmp
-*~
+*.swp
+# Environment
+.Rhistory
+.RData
+# Editors
+.vscode/
+.idea/
 ```
