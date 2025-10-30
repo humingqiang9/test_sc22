@@ -1,1 +1,47 @@
-(empty)
+```
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.RData
+*.Rds
+*.rds
+*.Rout
+*.log
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.tex.backup
+*.toc
+*.out
+
+# Dependencies
+*.zip
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.xz
+
+# Environment
+.env
+.env.local
+.env.
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+```
