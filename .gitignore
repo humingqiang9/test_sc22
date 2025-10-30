@@ -1,34 +1,4 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.bin
-*.out
-*.obj
-*.o
-*.a
-*.so
-*.dll
-*.exe
-
-# Dependencies
-*.lib
-*.so
-*.dylib
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build directories (if any)
-build/
-dist/
-target/
+# CI/CD
+.github/
 ```
