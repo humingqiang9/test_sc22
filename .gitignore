@@ -1,9 +1,43 @@
 ```
-# Thrift generated files
-*.thrift.gen-*
-*.thrift.go
-*.thrift.py
-*.thrift.js
-*.thrift.java
-gen-*/
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build directories
+build/
+dist/
 ```
