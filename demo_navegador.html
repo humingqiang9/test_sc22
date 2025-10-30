@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demonstração de Manipulação DOM</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .container {
+            border: 1px solid #ccc;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #output {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-left: 3px solid #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <h1>Manipulação de DOM com JavaScript</h1>
+    
+    <div class="container">
+        <h2 id="titulo">Título Original</h2>
+        <p id="paragrafo">Este é um parágrafo com conteúdo original.</p>
+        <button id="botao">Alterar Texto e Salvar</button>
+    </div>
+    
+    <div id="output">
+        <h3>Log de Execução:</h3>
+        <pre id="log"></pre>
+    </div>
+
+    <script>
+        // Função para adicionar mensagem ao log
+        function logMessage(message) {
+            const logElement = document.getElementById('log');
+            const timestamp = new Date().toLocaleTimeString();
+            logElement.textContent += `[${timestamp}] ${message}\n`;
+            logElement.scrollTop = logElement.scrollHeight; // Auto-scroll para o final
+        }
+
+        // Função para gerar nome de arquivo aleatório
+        function generateRandomFileName(extension = 'txt') {
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+            let result = '';
+            for (let i = 0; i < 10; i++) {
+                result += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            return `${result}.${extension}`;
+        }
+
+        // Função para alterar o texto de um elemento
+        function changeElementText(elementId, newText) {
+            const element = document.getElementById(elementId);
+            if (element) {
+                element.textContent = newText;
+                return true;
+            }
+            console.error(`Element with ID '${elementId}' not found`);
+            return false;
+        }
+
+        // Função para salvar conteúdo em arquivo
+        function saveToFile(content, filename) {
+            const blob = new Blob([content], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            
+            document.body.appendChild(a);
+            a.click();
+            
+            // Limpa após o download
+            setTimeout(() => {
+                document.body.removeChild(a);
+                window.URL.revokeObjectURL(url);
+            }, 100);
+            
+            logMessage(`Arquivo "${filename}" pronto para download com conteúdo: "${content}"`);
+        }
+
+        // Função principal de manipulação DOM e salvamento
+        function manipulateDOMAndSave() {
+            logMessage('Iniciando manipulação do DOM...');
+            
+            // Altera o texto de múltiplos elementos
+            const tituloAlterado = changeElementText('titulo', 'Título Alterado via JavaScript!');
+            const paragrafoAlterado = changeElementText('paragrafo', 'Este é o novo conteúdo do parágrafo após manipulação.');
+            
+            if (tituloAlterado) {
+                const tituloContent = document.getElementById('titulo').textContent;
+                const randomFileName = generateRandomFileName('txt');
+                saveToFile(tituloContent, randomFileName);
+                
+                logMessage(`Texto do título alterado para: "${tituloContent}"`);
+                logMessage(`Arquivo salvo com nome: ${randomFileName}`);
+            }
+            
+            if (paragrafoAlterado) {
+                const paragrafoContent = document.getElementById('paragrafo').textContent;
+                const randomFileName2 = generateRandomFileName('txt');
+                saveToFile(paragrafoContent, randomFileName2);
+                
+                logMessage(`Texto do parágrafo alterado para: "${paragrafoContent}"`);
+                logMessage(`Arquivo salvo com nome: ${randomFileName2}`);
+            }
+        }
+
+        // Adiciona evento ao botão
+        document.getElementById('botao').addEventListener('click', manipulateDOMAndSave);
+        
+        logMessage('Página carregada. Clique no botão para manipular o DOM e salvar arquivos.');
+    </script>
+</body>
+</html>
