@@ -1,0 +1,44 @@
+/* 旋转动画CSS */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素 */
+.rotating-element {
+  animation: rotate 2s linear infinite;
+  display: inline-block;
+}
+
+/* 示例：带边框的旋转正方形 */
+.rotating-box {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  animation: rotate 2s linear infinite;
+  margin: 50px;
+}
+
+/* 旋转的圆形 */
+.rotating-circle {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  border-radius: 50%;
+  animation: rotate 3s linear infinite;
+  margin: 50px;
+}
+
+/* 旋转的图像容器 */
+.rotate-image {
+  animation: rotate 4s linear infinite;
+  transition: animation-duration 0.3s ease;
+}
+
+.rotate-image:hover {
+  animation-duration: 1s; /* 悬停时加速旋转 */
+}
