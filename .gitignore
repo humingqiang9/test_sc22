@@ -1,1 +1,1 @@
-(empty)
+Nothing should be ignored in this case, as only a Python source file (`django_view_random12345.py`) was added without any build artifacts, dependencies, or temporary files.
