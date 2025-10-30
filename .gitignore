@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The only added file is 'LoginForm.vue', which is a source code file and should not be ignored.
+```
+# Generated from file changes
+# Protobuf generated files (if any)
+*.pb.go
+*.pb.js
+*.pb.ts
+*.py
+*.java
+*.cpp
+*.h
+```
