@@ -1,13 +1,21 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
 # Build artifacts
+zig-cache/
+zig-out/
 *.o
 *.obj
+*.exe
 *.out
+
+# Dependencies
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -17,15 +25,4 @@
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temporary Go files
-*.go~
-tmp.*
 ```
