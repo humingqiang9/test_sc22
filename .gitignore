@@ -1,3 +1,1 @@
-```
-wAp9ivgHbu
-```
+Nothing should be ignored in this case, as the only change is adding a single Fortran source file (.f90) without any build artifacts, dependencies, or temporary files.
