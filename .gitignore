@@ -1,4 +1,17 @@
 ```
-# Compiled files
-*.cs
+# Temporary files
+*.tmp
+*.zst
+
+# Environment and config
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
 ```
