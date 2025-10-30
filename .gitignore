@@ -1,3 +1,7 @@
-(button-style-5f2b8a.css is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
-
-(empty - output nothing)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array
+```
