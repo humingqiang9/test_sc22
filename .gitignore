@@ -1,25 +1,5 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Docker
-.dockerignore
+# GraphQL schema files are source code - don't ignore them
+# V6H4CT7RdBqV.graphql
+# schema.graphql
 ```
