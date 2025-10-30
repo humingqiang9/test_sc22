@@ -1,3 +1,61 @@
-(date_time_b25d57c7ee9e70a5.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
-
-(empty — output nothing)
+```
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+dist/
+build/
+out/
+# Dependencies
+node_modules/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs
+*.log
+# Environment
+.env
+.env.local
+*.env.*
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+# C/C++
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+obj/
+# Go
+*.exe
+*.test
+*.prof
+# Rust
+target/
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+```
