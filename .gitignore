@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ex
-```
+Nothing to ignore - the added file 'animal.rb' is a source code file and doesn't match any of the common ignore patterns. The change list contains only a source file and no build artifacts, dependencies, or temp files.
