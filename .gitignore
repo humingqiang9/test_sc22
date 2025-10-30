@@ -1,4 +1,1 @@
-```
-# SQL query files
-*.sql
-```
+Nothing should be ignored based on the provided file changes. The added file 'auth.service.ts' is a source code file that should be tracked in version control.
