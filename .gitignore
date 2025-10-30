@@ -1,26 +1,46 @@
 ```
 # Compiled and build artifacts
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-*.dvi
-*.ps
-
-# Editors
-.vscode/
-.idea/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Distribution and build directories
+dist/
+build/
+target/
+.venv/
+venv/
+.env/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
