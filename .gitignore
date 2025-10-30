@@ -1,25 +1,38 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Random files
+*_random.groovy
 
-# Dependencies
-vendor/
+# Groovy cache/compiled files
+*.class
+*.jar
+*.war
+*.ear
+build/
+target/
+.gradle/
+out/
 
-# Logs and temp files
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.tmp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Docker
-.dockerignore
+# Temp files
+*.tmp
+*.temp
+*~
 ```
