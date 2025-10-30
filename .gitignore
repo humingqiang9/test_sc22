@@ -1,5 +1,58 @@
 ```
-# Configuration and playbook files
-*.yml
-*.yaml
+# Temporary files
+*.tmp
+*.temp
+
+# JSON files that might be generated
+*.json
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+*.git
+*.gitignore
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.DS_Store
 ```
