@@ -1,4 +1,12 @@
 ```
-# VBA specific
-*.vba
+# Compiled and build artifacts
+*.pp
+
+# Logs and temp files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
