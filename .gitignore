@@ -1,13 +1,1 @@
-```
-# Compiled and binary files
-*.o
-*.obj
-*.out
-# Assembly/build artifacts
-*.asm~
-*.s~
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-```
+Nothing to output - the added file 'focus-input-directive.vue' is a source code file and should not be ignored.
