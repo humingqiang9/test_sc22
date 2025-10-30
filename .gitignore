@@ -1,8 +1,29 @@
 ```
-# Configuration and XML files
-*.xml
+# Compiled files
+*.class
 
-# Temporary and generated config files
-app-config.xml
-teVRwhYDvc5G.xml
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+target/
 ```
