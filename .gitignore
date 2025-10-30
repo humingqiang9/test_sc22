@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The added file 'tnkxp0ou0s.py' is a source code file that should be tracked in version control.
+```
+# Dart/Flutter build artifacts
+.dart_tool/
+.packages
+build/
+*.g.dart
+*.freezed.dart
+
+# Dependencies
+pubspec.lock
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
