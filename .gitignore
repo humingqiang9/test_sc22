@@ -1,1 +1,24 @@
-Nothing should be ignored since the added files are all Lua source code files (.lua) which are legitimate source files that should be tracked in version control.
+```yaml
+# YAML files (if they are build artifacts or temporary)
+*.yml.swp
+*.yaml.swp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.backup
+```
