@@ -1,16 +1,1 @@
-```
-# Thrift generated files
-*.py
-*.js
-*.java
-*.cpp
-*.rb
-*.php
-*.go
-*.m
-*.d
-*.html
-*.md
-*.txt
-gen-*/
-```
+Nothing should be ignored based on the provided file changes, as they are both C# source files (.cs) which are source code files that should be tracked in version control.
