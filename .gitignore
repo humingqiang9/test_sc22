@@ -1,23 +1,20 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.perl
-*.thrift.cpp
-*.thrift.go
-*.thrift.d
-*.thrift.st
-*.thrift.csharp
-*.thrift.swift
-*.thrift.scl
-*.thrift.node
-*.thrift.lua
-*.thrift.rs
-*.thrift
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.obj
+
+# Dependencies
+*.zip
+*.tar.gz
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rhistory
+.Rapp.history
 ```
