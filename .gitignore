@@ -1,6 +1,1 @@
-```
-# Shell script backup/swap files
-*.sh.swp
-*.sh~
-f09451af097c78a3.sh
-```
+Nothing to output - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
