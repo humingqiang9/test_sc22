@@ -1,1 +1,4 @@
-(todo-component-4829.js is a source file, so no .gitignore rules needed)
+```
+# Compiled files
+*.cs
+```
