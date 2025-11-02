@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file 'jtbl887x.fs' appears to be a source code file that should be tracked in the repository.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
