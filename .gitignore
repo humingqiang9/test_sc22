@@ -1,18 +1,5 @@
-```
-# Compiled and build artifacts
-*.pp
+(load_and_summary.R is an R source file, so no ignores needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```r
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
