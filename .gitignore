@@ -1,23 +1,4 @@
 ```
-# Temporary/backup files
-*.tmp
-*~
-
-# PHP-specific
-*.php.bak
-*.php~
-.php_cs
-.php_cs.cache
-
-# Environment and config
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Backup files
-*.bak
-*.backup
+# Compiled and build artifacts
+*.fs
 ```
