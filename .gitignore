@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file '8A41xYjwAHTu.kt' is a Kotlin source file and should not be ignored.
+```
+# PHP compiled files
+*.php~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
