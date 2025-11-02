@@ -1,18 +1,1 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
-
-# Other files and folders
-.settings/
-
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+Nothing should be ignored based on the provided file changes. The added file 'udKZ4L3XW0.f90' is a source code file (Fortran source file with .f90 extension) and should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no .gitignore rules are needed.
