@@ -1,29 +1,16 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.packages
-build/
-*.g.dart
-*.freezed.dart
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Dependencies
-pubspec.lock
+# Executables
+find_max
+
+# Temporary files
+*.tmp
+*.swp
 
 # Logs
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
