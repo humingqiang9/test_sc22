@@ -1,11 +1,8 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
+# PHP related
+*.php~
+*.php.bak
+*.php.swp
 
 # Logs and temp files
 *.log
@@ -15,9 +12,13 @@ venv/
 # Environment
 .env
 .env.local
-.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
