@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file `README_new_project.md` is a source/config file and should not be ignored.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
