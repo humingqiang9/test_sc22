@@ -1,26 +1,25 @@
 ```
-# Julia artifacts
-*.jld2
-*.ji
-*.so
-*.dylib
-*.dll
+# Compiled files
+*.pyc
+*.pp
 
-# Dependencies
-.julia/
-deps/
-test/
+# Cache directories
+__pycache__/
+pycache/
 
 # Build artifacts
-build/
-dist/
-target/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
@@ -31,7 +30,26 @@ target/
 *.swp
 *.swo
 
+# Logs
+*.log
+
+# Temp files
+*.tmp
+
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / build artifacts
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
