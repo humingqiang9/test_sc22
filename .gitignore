@@ -1,1 +1,44 @@
-Nothing to output - the change list contains only a source code file (.cs) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Environment files
+*.env
+*.env.*
+.env.local
+
+# Configuration files (if they follow common patterns)
+*config*.ini
+*.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.ENV
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.db
+*.db-journal
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+```
