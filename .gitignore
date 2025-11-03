@@ -1,1 +1,7 @@
-(empty)
+```
+# Editor/IDE files
+.vscode/
+
+# Environment files
+.env.local
+```
