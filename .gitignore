@@ -1,17 +1,70 @@
 ```
-# Build artifacts
-*.o
-*.obj
-*.out
+# SQL query files (if they are generated/temporary)
+*.sql
 
-# Temp files
+# If there are any build artifacts or dependencies in the project
+# (based on common patterns since specific artifacts weren't listed)
+*.log
 *.tmp
 *.swp
+*.swo
 
-# Logs
-*.log
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Editors
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# IDE specific
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.whl
+*.egg
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
