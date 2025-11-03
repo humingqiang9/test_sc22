@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore since only a PHP source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.cr
+```
