@@ -1,4 +1,19 @@
 ```
-# Build system files
-Makefile_compilation_rule_*
+# Lua temporary files
+*.tmp
+*.temp
+
+# Editor/IDE files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
