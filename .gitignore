@@ -1,24 +1,32 @@
-```
-# PHP related
-*.php~
-*.php.bak
-*.php.swp
+```powershell
+# PowerShell modules and profiles
+Modules/
+Profiles/
 
-# Environment
+# PowerShell execution logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Build artifacts (if any PowerShell build tools are used)
+dist/
+build/
+target/
 ```
