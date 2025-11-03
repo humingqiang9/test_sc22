@@ -1,19 +1,13 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.bin
-*.out
-*.obj
-*.o
-*.a
-*.so
-*.dll
-*.exe
+*.pyc
+__pycache__/
 
 # Dependencies
-*.lib
-*.so
-*.dylib
+.venv/
+venv/
+pip-log.txt
+pipenv.lock
 
 # Logs and temp files
 *.log
@@ -21,14 +15,44 @@
 *.swp
 *.swo
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+*.pyc
+*~
+.DS_Store
+Thumbs.db
 
-# Build directories (if any)
-build/
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# Distribution / packaging
 dist/
-target/
+build/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
 ```
