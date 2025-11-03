@@ -1,9 +1,8 @@
 ```
-# Configuration files
-*.ini
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
 ```
