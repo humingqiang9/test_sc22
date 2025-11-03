@@ -1,54 +1,74 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+# Configuration files
+*.conf
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Logs
+*.log
 
-# Python specific
-*.pyc
+# Python
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
-*.so
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.ipynb_checkpoints
 
-# Distribution / packaging
-.Python
+# Ruby
+*.gem
+*.rbc
+.bundle
+.config
+.yardoc
+_yardoc
+doc/
+.rdoc
+.rbx
 *.so
-*.egg-info/
-dist/
-build/
-*.egg
-*.tar.gz
-*.whl
-
-# System files
-.DS_Store
-Thumbs.db
+*.o
+*.pyc
+*.pyo
+*.pyd
+*.jar
+*.class
+*.gem
+vendor/bundle
+.bundle
+.jruby.gem
+*.rbc
+spec/reports
+test/reports
+.rspec
+Guardfile
+.rspec
+Bundlerfile
+*.bundle
+lib/bundler
+*.rbc
+.bundle
+config.ru
 ```
