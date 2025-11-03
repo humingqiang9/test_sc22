@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-_build/
-# Dependencies
-deps/
-_rebar/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'Produto.swift' is a source code file that should be tracked in version control.
