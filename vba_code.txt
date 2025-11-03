@@ -1,0 +1,25 @@
+' VBA code to fill Excel cells using loops
+Sub FillCellsUsingLoops()
+    Dim i As Integer
+    Dim j As Integer
+    
+    ' Fill cells in a range using nested loops
+    For i = 1 To 10 ' Rows
+        For j = 1 To 5 ' Columns
+            ' Fill cells with a pattern: "Row-Col" format
+            Cells(i, j).Value = "R" & i & "C" & j
+        Next j
+    Next i
+    
+    ' Additional example: Fill column A with numbers 1 to 20
+    For i = 1 To 20
+        Cells(i, 1).Value = i
+    Next i
+    
+    ' Example: Fill a specific range B1:B10 with random numbers
+    For i = 1 To 10
+        Cells(i, 2).Value = Int(Rnd() * 100) ' Random number between 0 and 99
+    Next i
+    
+    MsgBox "Cells have been filled using loops!"
+End Sub
