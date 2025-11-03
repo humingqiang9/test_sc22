@@ -1,6 +1,37 @@
 ```
-hello
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Docker
+Dockerfile_*
+
+# Go specific
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+*.obj
+*.out
+*.test
+*.prof
+.cover
 ```
