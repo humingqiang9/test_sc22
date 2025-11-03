@@ -1,0 +1,5 @@
+Goroutine 2 processou o trabalho 2
+Goroutine 3 processou o trabalho 3
+Goroutine 1 processou o trabalho 1
+Goroutine 3 processou o trabalho 5
+Goroutine 2 processou o trabalho 4
