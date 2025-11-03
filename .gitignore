@@ -1,11 +1,1 @@
-```
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'ClasseMagica_7f3a9b2d.php' appears to be a PHP source code file, which should not be ignored. Since there are no build artifacts, dependency directories, or other files that need ignoring, the .gitignore should remain empty.
