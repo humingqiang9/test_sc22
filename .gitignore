@@ -1,1 +1,28 @@
-(random_file_writer.f90 is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.crystal/
+lib/
+bin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
