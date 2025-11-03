@@ -1,4 +1,11 @@
 ```
-# Build system
-Makefile_zxcvbnm
+# Compiled files
+*.class
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
