@@ -1,2 +1,5 @@
-**/*.json
-xlx90wbnri.json
+```
+# GraphQL schema files are source code - don't ignore them
+# The added .graphql files appear to be source/schema files, not build artifacts
+# No additional ignores needed for this change set
+```
