@@ -1,16 +1,10 @@
 ```
-# Thrift generated files
-*.py
-*.js
-*.java
-*.cpp
-*.rb
-*.php
-*.go
-*.m
-*.d
-*.html
-*.md
-*.txt
-gen-*/
+# Temporary files
+*.tmp
+tmp.*
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
