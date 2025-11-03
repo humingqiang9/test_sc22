@@ -1,1 +1,24 @@
-(empty)
+```
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.ts.map
+*.jsx.map
+*.tsx.map
+
+# Dependencies
+node_modules/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+```
