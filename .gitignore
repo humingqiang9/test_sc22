@@ -1,11 +1,15 @@
 ```
-# Configuration files
-*.pp
+# Temporary scraper files
+scraper_*.txt
+scraper_*.py
+
+# Compiled Python files
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -15,31 +19,4 @@
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
 ```
