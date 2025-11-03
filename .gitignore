@@ -1,1 +1,14 @@
-Nothing should be ignored since the added files are source code files (.m files) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# VBA specific ignores
+*.vba~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
