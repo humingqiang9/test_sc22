@@ -1,4 +1,1 @@
-```
-__pycache__/
-*.pyc
-```
+Nothing should be ignored based on the provided file changes. The added file `view_controller_abc123.swift` is a source code file that should be tracked in version control.
