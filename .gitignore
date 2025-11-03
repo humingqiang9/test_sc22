@@ -1,8 +1,13 @@
 ```
-# Configuration and XML files
-*.xml
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Temporary and generated config files
-app-config.xml
-teVRwhYDvc5G.xml
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
