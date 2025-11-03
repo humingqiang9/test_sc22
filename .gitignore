@@ -1,35 +1,7 @@
 ```
-# Compiled Java/Scala classes
-*.class
-
-# Dependencies
-target/
-.libs/
-.venv/
-venv/
-node_modules/
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+find_max
 ```
