@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-find_max
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is a PowerShell script file (.ps1), which is a source code file and should not be ignored.
