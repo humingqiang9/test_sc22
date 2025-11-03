@@ -1,4 +1,17 @@
 ```
-# Compiled and build artifacts
-*.v
+# Build artifacts
+*.groovy
+build/
+target/
+
+# Dependencies
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
 ```
