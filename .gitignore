@@ -1,22 +1,18 @@
 ```
-# Configuration and YAML files
-*.yml
-*.yaml
-
-# Ansible specific
-*.retry
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.nims
+*.nimble
+nimcache/
+# Dependencies
+.nimble/
+# Logs and temp files
 *.log
-
-# Temporary and backup files
 *.tmp
-*.bak
-*~
-```
-
-Wait, I need to reconsider. The added files are YAML configuration files (`e24f99ad81e94b04.yml`, `restart_service_playbook.yml`) which are source/config files, not build artifacts or temporary files. According to rule #6, if the changes contain only source or config files and no build artifacts, dependencies, or temp files, I should output nothing.
-
-Since these are legitimate configuration files that should be tracked in version control, and there are no build artifacts or temporary files in the changes, no .gitignore rules are needed.
-
-```yaml
-
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
