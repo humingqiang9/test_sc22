@@ -1,18 +1,24 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.beam
+*.o
+*.obj
+
+# Erlang/OTP
+.eunit/
+.coverage/
+erl_crash.dump
 
 # Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
