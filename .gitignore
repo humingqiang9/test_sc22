@@ -1,4 +1,9 @@
 ```
-# Generated from file changes
-*.thrift
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if generated)
+r9z3l3oe9a.toml
 ```
