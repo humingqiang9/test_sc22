@@ -1,0 +1,5 @@
+Exceção lançada e capturada:
+Tipo: ArithmeticException
+Mensagem: / by zero
+StackTrace:
+  at ExcecaoAleatoria.main(ExcecaoAleatoria.java:22)
