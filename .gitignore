@@ -1,1 +1,30 @@
-Nothing to ignore - the change list contains only a source code file (.adb) without any build artifacts, dependencies, or temporary files.
+```
+# PHP related
+*.php~
+*.php.bak
+*.php.swp
+
+# General temp files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
