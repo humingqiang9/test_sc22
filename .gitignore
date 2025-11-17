@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes, as they only contain source code files (.py files) without any build artifacts, dependencies, or temporary files.
+```
+# Log files
+*.log
+
+# Data files
+*.dat
+
+# Temporary swap files
+swap_result_*.txt
+swap_result_*.log
+swap_result_*.dat
+```
