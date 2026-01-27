@@ -1,0 +1,38 @@
+---
+- name: Update all servers
+  hosts: all
+  become: yes
+  tasks:
+    - name: Update apt cache (Debian/Ubuntu)
+      apt:
+        update_cache: yes
+      when: ansible_os_family == "Debian"
+
+    - name: Upgrade all packages (Debian/Ubuntu)
+      apt:
+        upgrade: dist
+      when: ansible_os_family == "Debian"
+      register: apt_result
+
+    - name: Update yum cache (RedHat/CentOS/Fedora)
+      yum:
+        name: '*'
+        state: latest
+      when: ansible_os_family == "RedHat"
+      register: yum_result
+
+    - name: Update dnf cache (Fedora/RHEL 8+)
+      dnf:
+        name: '*'
+        state: latest
+      when: ansible_distribution == "Fedora" or (ansible_os_family == "RedHat" and ansible_distribution_major_version is version('8', '>='))
+
+    - name: Reboot server if needed (Debian/Ubuntu)
+      reboot:
+      when: ansible_os_family == "Debian" and apt_result.changed
+
+    - name: Reboot server if needed (RedHat/CentOS/Fedora)
+      reboot:
+      when: 
+        - ansible_os_family == "RedHat"
+        - (yum_result.changed or ansible_distribution == "Fedora")
