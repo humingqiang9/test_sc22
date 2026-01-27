@@ -1,40 +1,49 @@
-```
-# Compiled and build artifacts
-*.exe
-*.dll
+# Julia-specific ignores
+.julia/
+*.ji
+*.jl.cov
+*.jl.mem
 *.so
-*.o
-*.obj
-*.out
-*.class
-*.pyc
-__pycache__/
-*.dll.config
-*.pdb
+*.dylib
+*.dll
+
 # Dependencies
-node_modules/
-venv/
-.venv/
+.julia/
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Environment
 .env
 .env.local
 *.env.*
-# Build directories
-dist/
-build/
-target/
+
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
 # Logs and temp files
 *.log
 *.tmp
-# Coverage
-coverage/
-htmlcov/
-.coverage
-# OS
+
+# Python artifacts (if mixed project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node artifacts (if mixed project)
+node_modules/
+
+# System files
 .DS_Store
 Thumbs.db
-```
+.git/
+.gitignore
+README.md
+LICENSE
+Makefile
