@@ -1,8 +1,1 @@
-```
-# Compiled and build artifacts
-*.exe
-*.out
-*.o
-*.obj
-tmp.*.ex
-```
+Nothing should be ignored in this case, as the only added file is a source code file (.asm) without any build artifacts, dependencies, or temporary files in the changes.
