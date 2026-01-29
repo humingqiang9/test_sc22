@@ -1,113 +1,161 @@
-```
-# Configuration files
-*.yaml
-*.yml
-
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.Rapp.history
+.Rprofile.swp
+*.rds
+*.rda
+*.RData
+*.Rhistory
+*.Renviron
+*.Renviron.*
+.Rbuildignore
+.Rinstignore
+.Rlibs
+*/.lib.loc
+packrat/lib-R
+packrat/src
+packrat/lib-ext
+packrat/lib-python
+packrat/.R
+packrat/bundles
+packrat/deps
+packrat/downloads
+packrat/lib
+packrat/rsconnect
+packrat/src
+packrat/lib-R
+packrat/lib-ext
+packrat/lib-python
+packrat/.R
+packrat/bundles
+packrat/deps
+packrat/downloads
+packrat/lib
+packrat/rsconnect
+renv/library
+renv/activate.R
+renv/sandbox
+renv/mirror
+renv/profiles
+renv/staging
+renv/scratch
+renv/system
+renv/python
+renv/shims
+renv/bin
+renv/lib
+renv/cache
+renv/lock
+renv/activate
+renv/libraries.rds
+renv/settings.json
+renv/version
+renv/DESCRIPTION
+renv/LICENSE
+renv/NEWS.md
+renv/README.md
+renv/CITATION
+renv/CITATION.bib
+renv/Makefile
+renv/config
+renv/ignore
+renv/library
+renv/activate.R
+renv/sandbox
+renv/mirror
+renv/profiles
+renv/staging
+renv/scratch
+renv/system
+renv/python
+renv/shims
+renv/bin
+renv/lib
+renv/cache
+renv/lock
+renv/activate
+renv/libraries.rds
+renv/settings.json
+renv/version
+renv/DESCRIPTION
+renv/LICENSE
+renv/NEWS.md
+renv/README.md
+renv/CITATION
+renv/CITATION.bib
+renv/Makefile
+renv/config
+renv/ignore
+# Dependencies
+.libPaths()
 # Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
+.Renviron
+.Rprofile
 # Temporary files
 *.tmp
 *.swp
 *~
-
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Dependencies
-node_modules/
-__pycache__/
-*.egg-info/
-.venv/
-venv/
-.env/
-
-# Build outputs
+ehthumbs.db
+Icon?
+.directory
+.Spotlight-V100
+.Trashes
+# Logs
+*.log
+# Build artifacts
 dist/
 build/
 target/
-out/
-*.out
-
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+# IDE specific
+.vscode/
+.idea/
+*.tm_properties
+*.sublime-project
+*.sublime-workspace
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+# Python artifacts (in case of mixed projects)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+# Node.js artifacts (in case of mixed projects)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 # Compression files
 *.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 *.gz
-*.tar
-*.tgz
+*.rar
+*.7z
 *.bz2
 *.xz
-*.7z
-*.rar
-*.zst
+*.Z
+*.lz
+*.lzo
 *.lz4
 *.lzh
 *.cab
 *.arj
 *.rpm
 *.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.log
-
-# C/C++
-*.o
-*.a
-*.obj
-*.so
-*.dll
-*.exe
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Gradle
-.gradle/
-build/
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
-# Git
-*.orig
-*.rej
-```
+*.zst
