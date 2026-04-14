@@ -1,4 +1,10 @@
 ```
-# GraphQL schema
-schema.graphql
+# Package files
+*.deb
+
+# Service files
+services_*.txt
+
+# Temporary files
+*.tmp
 ```
