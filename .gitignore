@@ -1,9 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files that might be generated
-*.ini
-```
+Nothing should be ignored since only a Go source file (.go) was added and no build artifacts, dependencies, or temporary files are present in the changes.
