@@ -1,15 +1,13 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Compiled files
+*.cr
 
-# Shell script backups
-*.sh~
-*_.sh
+# Dependencies
+.libs/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
 # Environment
 .env
@@ -19,8 +17,4 @@
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
